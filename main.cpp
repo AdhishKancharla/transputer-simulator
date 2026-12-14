@@ -1,3 +1,8 @@
+/* 
+ AI-generated (Claude Opus 5.5), December 2026.
+ Yet to verify with real programs that the simulator works correctly.
+*/
+
 #include "t414.hpp"
 
 #include <cstdio>
